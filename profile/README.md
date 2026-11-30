@@ -32,6 +32,7 @@ Sub-millisecond distributed NVMe software-defined block storage engineered from 
 | :--- | :--- | :--- |
 | [**`ruststor/ruststor`**](https://github.com/ruststor/ruststor) | Proprietary (Docs Preview) | Official Architecture Documentation, Bare-Metal Benchmark Reports, Production Qualification, Roadmap, and [`ruststor.com`](https://ruststor.com) landing page. |
 | [**`ruststor/cinder-driver`**](https://github.com/ruststor/cinder-driver) | Apache-2.0 | Official OpenStack Cinder Volume Driver supporting Native QEMU (`ruststor://`), NVMe-oF/TCP ANA multipath, Glance O(1) fast-clone, multi-attach, group snapshots, S3 backup, and Cinder Replication v2.1 DR. |
+| [**`ruststor/kvm-integration`**](https://github.com/ruststor/kvm-integration) | GPL-2.0+ / LGPL-2.1+ / Apache-2.0 | Native QEMU/KVM `ruststor://` block driver, Libvirt protocol patch, OpenStack Nova & Glance drivers, public C-ABI header, and Ubuntu/UCA `.deb` packaging Dockerfiles. |
 | [**`ruststor/deploy`**](https://github.com/ruststor/deploy) | Apache-2.0 | Production Observability & Deployment kit: Prometheus scrape configs, alert rules, Grafana dashboards, Docker Compose monitoring stack, and declarative `rsorch` cluster specifications. |
 
 ---
