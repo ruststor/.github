@@ -50,6 +50,6 @@ Sub-millisecond distributed NVMe software-defined block storage engineered from 
 
 For **Proof-of-Concept (POC) deployments**, architecture briefings, or commercial licensing:
 - Website: **[ruststor.com](https://ruststor.com)**
-- Email: **hoannv46@gmail.com**
+- Email: **contact@ruststor.com**
 
 <sub>*RustStor is an independent project and is not affiliated with or endorsed by the Rust Foundation.*</sub>
